@@ -73,7 +73,7 @@ def test_archive_lifecycle(juju):
         os.environ["OCTEZ_CHARM"],
         "octez",
         config=config,
-        base="ubuntu@24.04",
+        base=os.environ.get("OCTEZ_BASE", "ubuntu@24.04"),
         to=os.environ.get("OCTEZ_TEST_MACHINE"),
     )
     ready(juju, timeout=3600)
