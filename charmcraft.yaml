@@ -7,6 +7,7 @@ description: |
   Import archive snapshots outside Juju hooks and publish runtime metadata.
 platforms:
   ubuntu@24.04:amd64:
+  ubuntu@26.04:amd64:
 parts:
   charm:
     plugin: uv

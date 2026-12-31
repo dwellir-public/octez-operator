@@ -1,7 +1,7 @@
 # Octez EVM operator
 
 This Juju machine charm runs a native Octez EVM observer with archive history.
-It targets Ubuntu 24.04 on amd64 and uses systemd.
+It targets Ubuntu 24.04 and 26.04 on amd64 and uses systemd.
 Deploy one unit per application. Use separate applications or models for replicas.
 
 ## Deploy

@@ -1,3 +1,4 @@
+BASE ?= 24.04
 .PHONY: charm-venv lock fmt-test lint-test unit-test integration-test build-charm
 charm-venv:
 	uv sync --frozen --all-groups
@@ -13,4 +14,4 @@ unit-test:
 integration-test:
 	uv run --frozen --group integration pytest tests/integration -v $(ARGS)
 build-charm:
-	charmcraft pack --platform=ubuntu@24.04:amd64
+	charmcraft pack --platform=ubuntu@$(BASE):amd64
